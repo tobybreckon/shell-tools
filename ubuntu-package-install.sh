@@ -209,7 +209,14 @@ case $1 in
 		    v4l-conf nvtop htop nano git gnome-tweaks gpg \
 		    libheif-examples 
 
-   ##########
+    ;;
+
+  dusc)
+  
+    # install serial tools needed for DU Solar Car (DUSC) software testing
+
+    sudo zypper install minicom pv socat
+
     ;;
 
   *)

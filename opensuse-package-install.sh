@@ -325,6 +325,14 @@ case $1 in
     sudo zypper install bluez-obexd obexd obexfs wireguard-tools solaar
     ;;
 
+  dusc)
+  
+    # install serial tools needed for DU Solar Car (DUSC) software testing
+
+    sudo zypper install minicom pv socat
+
+    ;;
+
   *)
     echo
     echo "Usage: opensuse-package-install.sh [chrome | zoom | vscode | edge | .net |"
@@ -333,7 +341,7 @@ case $1 in
     echo "                                    zed | clamav | pdfjam-extras |"
     echo "                                    patterns | realsense | pheonix | nordvpn |"
     echo "                                    libreoffice-extensions | laptop-extras |"
-    echo "                                    packaging | opencv-extras | baseline | ... ]"
+    echo "                                    packaging | opencv-extras | baseline | dusc ... ]"
     echo
     echo "[ target install CUDA/cudnn version: " $CUDA_VERSION " ]"
     echo "[ \"a quick hack\" by Toby Breckon, 2022+ ]"
