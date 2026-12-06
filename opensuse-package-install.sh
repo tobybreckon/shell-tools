@@ -330,6 +330,12 @@ case $1 in
     # install serial tools needed for DU Solar Car (DUSC) software testing
 
     sudo zypper install minicom pv socat
+    sudo mkdir /opt/arduino-cli
+    
+    curl -fsSL https://raw.githubusercontent.com/arduino/arduino-cli/master/install.sh > install.sh
+    cd /opt/arduino-cli
+    sudo sh $TMPDIR/install.sh
+    sudo ln -s /opt/arduino-cli/bin/arduino-cli /usr/local/bin/arduino-cli
 
     ;;
 
